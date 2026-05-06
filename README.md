@@ -1,0 +1,2 @@
+# STREAMPULSE-A-Multi-Tier-Subscription-Simulation-Engine
+StreamPulse is a modern web-based application developed to simulate the working of real-world OTT streaming platforms. The system focuses on providing subscription-based content access along with secure login functionality and role-based access control. It enables users to register, choose subscription plans, and access content accordingly.
